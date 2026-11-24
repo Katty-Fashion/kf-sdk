@@ -1,0 +1,31 @@
+{
+  "id": "manifest/provider-of-unknown-domain",
+  "area": "manifest",
+  "description": "A domain outside the closed vocabulary (in 2.4 only threed) is refused, named.",
+  "source": "sdk-protocol.md §3.2, §15.11",
+  "input": {
+    "manifest": {
+      "schemaVersion": 3,
+      "slug": "kf-three",
+      "name": "module.name",
+      "version": "1.0.0",
+      "platform": ">=4.1",
+      "i18n": {
+        "en": {
+          "module.name": "Three"
+        }
+      },
+      "capabilities": {
+        "providerOf": [
+          "threed-viewer"
+        ]
+      }
+    }
+  },
+  "expect": {
+    "valid": false,
+    "errorsContain": [
+      "capabilities.providerOf[0] \"threed-viewer\" is not a platform domain (known: threed)"
+    ]
+  }
+}

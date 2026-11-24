@@ -1,6 +1,6 @@
 # The public module SDK
 
-The current version is **4.1.2** (`sdk/4.1.2/`): protocol 2.3 (additive over 2.2), manifest `schemaVersion` 3; `sdk/4.1.1/` is protocol 2.2 (module help notes); `sdk/4.1.0/`
+The current version is **4.1.3** (`sdk/4.1.3/`): protocol 2.4 (additive over 2.3: `capabilities.providerOf`), manifest `schemaVersion` 3; `sdk/4.1.2/` is protocol 2.3 (version copy/delete hooks, asset annotations port); `sdk/4.1.1/` is protocol 2.2 (module help notes); `sdk/4.1.0/`
 (protocol 2.1) was the first public one. From
 4.1 on, the platform, the SDK and the release milestone share the same major.minor, and an SDK X.Y.z needs a platform
 >= X.Y. Each published version appears as `sdk/<version>/` and is never rewritten: a correction is a new version.

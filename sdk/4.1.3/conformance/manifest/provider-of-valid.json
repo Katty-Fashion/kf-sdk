@@ -1,0 +1,32 @@
+{
+  "id": "manifest/provider-of-valid",
+  "area": "manifest",
+  "description": "capabilities.providerOf names the platform domain threed; the typed manifest reads it.",
+  "source": "sdk-protocol.md §3.2, §15.11",
+  "input": {
+    "manifest": {
+      "schemaVersion": 3,
+      "slug": "kf-three",
+      "name": "module.name",
+      "version": "1.0.0",
+      "platform": ">=4.1",
+      "i18n": {
+        "en": {
+          "module.name": "Three"
+        }
+      },
+      "capabilities": {
+        "providerOf": [
+          "threed"
+        ]
+      }
+    }
+  },
+  "expect": {
+    "valid": true,
+    "warningsContain": [],
+    "read": {
+      "/capabilities/providerOf/0": "threed"
+    }
+  }
+}

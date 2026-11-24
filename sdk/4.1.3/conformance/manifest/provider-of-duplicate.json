@@ -1,0 +1,32 @@
+{
+  "id": "manifest/provider-of-duplicate",
+  "area": "manifest",
+  "description": "A domain declared twice is refused at its second place.",
+  "source": "sdk-protocol.md §3.2, §15.11",
+  "input": {
+    "manifest": {
+      "schemaVersion": 3,
+      "slug": "kf-three",
+      "name": "module.name",
+      "version": "1.0.0",
+      "platform": ">=4.1",
+      "i18n": {
+        "en": {
+          "module.name": "Three"
+        }
+      },
+      "capabilities": {
+        "providerOf": [
+          "threed",
+          "threed"
+        ]
+      }
+    }
+  },
+  "expect": {
+    "valid": false,
+    "errorsContain": [
+      "capabilities.providerOf[1] \"threed\" is declared twice"
+    ]
+  }
+}
